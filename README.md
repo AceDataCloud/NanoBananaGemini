@@ -1,5 +1,7 @@
 # Nano Banana by Ace Data Cloud for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/NanoBananaMCP`. On an existing installation, run `gemini extensions update nano-banana-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 Use Nano Banana image generation/editing and retrieve the original task from Gemini CLI. **Ace Data Cloud** provides this independent integration; it is not an official Nano Banana or Google product and does not add a main-model provider.
 
 [简体中文](readme/README_zh_Hans.md) · [Current price](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananagemini_pricing)
